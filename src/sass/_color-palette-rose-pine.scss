@@ -1,0 +1,86 @@
+// Rosé Pine Theme Color Palette
+// Source: https://rosepinetheme.com
+//
+// Slot mapping into Colloid's expected names:
+//   blue   <- Foam   (DEFAULT ACCENT)
+//   red    <- Love   (error / destructive)
+//   pink   <- Rose   (secondary pink)
+//   purple <- Iris   (alt accent)
+//   teal   <- Pine   (success)
+//   green  <- Pine   (Rosé Pine has no green; aliased)
+//   yellow <- Gold   (warning)
+//   orange <- Gold   (Rosé Pine has no orange; aliased)
+//
+// Per-slot:
+//   *-light  -> dark-variant theme (brighter accent on dark bg)
+//   *-dark   -> light-variant theme (Dawn palette, for contrast on light bg)
+
+// Love
+$red-light: #eb6f92;
+$red-dark:  #b4637a;
+
+// Rose
+$pink-light: #ebbcba;
+$pink-dark:  #d7827e;
+
+// Iris
+$purple-light: #c4a7e7;
+$purple-dark:  #907aa9;
+
+// Foam — default accent
+$blue-light: #9ccfd8;
+$blue-dark:  #56949f;
+
+// Pine
+$teal-light: #31748f;
+$teal-dark:  #286983;
+
+// Pine (alias)
+$green-light: #31748f;
+$green-dark:  #286983;
+
+// Gold
+$yellow-light: #f6c177;
+$yellow-dark:  #ea9d34;
+
+// Gold (alias)
+$orange-light: #f6c177;
+$orange-dark:  #ea9d34;
+
+// Greys / surfaces — ordered light → dark
+// Light end uses Rosé Pine Dawn; dark end uses Rosé Pine main palette.
+$grey-050: #faf4ed; // Dawn base
+$grey-100: #f4ede4; // Dawn highlight low
+$grey-150: #f2e9e1; // Dawn overlay
+$grey-200: #dfdad9; // Dawn highlight med
+$grey-250: #cecacd; // Dawn highlight high
+$grey-300: #b8b3c7; // derived — between hl-high and muted
+$grey-350: #9893a5; // Dawn muted
+$grey-400: #797593; // Dawn subtle
+$grey-450: #6e6a86; // muted
+$grey-500: #908caa; // subtle
+$grey-550: #524f67; // highlight high
+$grey-600: #403d52; // highlight med
+$grey-650: #1f1d2e; // surface  — sidebar bg (non-blackness)
+$grey-700: #191724; // base     — MAIN DARK BG (non-blackness)
+$grey-750: #16141f; // derived  — scrim   (non-blackness)
+$grey-800: #14121d; // derived  — OSD     (non-blackness)
+$grey-850: #16141f; // blackness sidebar
+$grey-900: #0f0d18; // blackness main bg
+$grey-950: #050308; // blackness OSD/scrim
+
+// White / black
+$white: #faf4ed; // Dawn base
+$black: #191724; // RP base
+
+// Window control buttons
+$button-close: if($variant == 'light', $red-dark,    $red-light);   // Love
+$button-max:   if($variant == 'light', $green-dark,  $green-light); // Pine
+$button-min:   if($variant == 'light', $yellow-dark, $yellow-light);// Gold
+
+// Link
+$links: if($variant == 'light', $blue-dark, $blue-light); // Foam
+
+// Theme default = Foam
+$default-light: $blue-light;
+$default-dark:  $blue-dark;

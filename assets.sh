@@ -256,6 +256,47 @@ make_assets() {
     esac
   fi
 
+  if [[ "$scheme" == '-RosePine' ]]; then
+    case "$theme" in
+      '')
+        theme_color_dark='#56949f'
+        theme_color_light='#9ccfd8'
+        ;;
+      -Purple)
+        theme_color_dark='#907aa9'
+        theme_color_light='#c4a7e7'
+        ;;
+      -Pink)
+        theme_color_dark='#d7827e'
+        theme_color_light='#ebbcba'
+        ;;
+      -Red)
+        theme_color_dark='#b4637a'
+        theme_color_light='#eb6f92'
+        ;;
+      -Orange)
+        theme_color_dark='#ea9d34'
+        theme_color_light='#f6c177'
+        ;;
+      -Yellow)
+        theme_color_dark='#ea9d34'
+        theme_color_light='#f6c177'
+        ;;
+      -Green)
+        theme_color_dark='#286983'
+        theme_color_light='#31748f'
+        ;;
+      -Teal)
+        theme_color_dark='#286983'
+        theme_color_light='#31748f'
+        ;;
+      -Grey)
+        theme_color_dark='#797593'
+        theme_color_light='#908caa'
+        ;;
+    esac
+  fi
+
   if [[ "$blackness" == 'true' ]]; then
     case "$scheme" in
       '')
@@ -299,6 +340,13 @@ make_assets() {
         background_darker='#1e1e2e'
         titlebar_light='#e6e9ef'
         titlebar_dark='#11111b'
+        ;;
+      -RosePine)
+        background_light='#faf4ed'
+        background_dark='#0f0d18'
+        background_darker='#16141f'
+        titlebar_light='#f2e9e1'
+        titlebar_dark='#050308'
         ;;
     esac
   else
@@ -344,6 +392,13 @@ make_assets() {
         background_darker='#303446'
         titlebar_light='#e6e9ef'
         titlebar_dark='#24273a'
+        ;;
+      -RosePine)
+        background_light='#faf4ed'
+        background_dark='#191724'
+        background_darker='#1f1d2e'
+        titlebar_light='#f2e9e1'
+        titlebar_dark='#1f1d2e'
         ;;
     esac
   fi
@@ -463,6 +518,17 @@ make_assets() {
         button_close="#ff9c9e"
         button_max="#b6cf8f"
         button_min="#eacb8e"
+      fi
+      ;;
+    -RosePine)
+      if [[ "$color" == '-Light' ]]; then
+        button_close="#b4637a"
+        button_max="#286983"
+        button_min="#ea9d34"
+      else
+        button_close="#eb6f92"
+        button_max="#31748f"
+        button_min="#f6c177"
       fi
       ;;
   esac
